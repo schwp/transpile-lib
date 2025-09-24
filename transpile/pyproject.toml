@@ -1,0 +1,25 @@
+[project]
+name = "transpile"
+version = "0.1.0"
+description = "transpile library to transpile basic ML models to C file"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Pierre SCHWEITZER", email = "pierre.schweitzer@epita.fr"}
+]
+dependencies = [
+    "joblib>=1.5.2",
+    "pytest>=8.4.2",
+    "scikit-learn>=1.7.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "--strict-markers --strict-config"
+
+[dependency-groups]
+dev = [
+    "pytest-cov>=7.0.0",
+    "pytest-xdist>=3.8.0",
+]
